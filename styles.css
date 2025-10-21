@@ -1,0 +1,64 @@
+    /* Styles for mobile devices) */
+@media screen and (max-width: 767px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+/* Styles for tablets*/
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  body {
+    font-size: 16px;
+  }
+  .container {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+
+/* Styles for desktops */
+@media screen and (min-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+  .container {
+    width: 960px;
+    margin: 0 auto;
+  }
+}
+    
+    
+    
+    body {
+      background-color: lightblue;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      line-height: 1.6;
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+
+
+    h1 {
+      font-style: italic;
+      font-family: 'Courier New', Courier, monospace;
+      text-align: center;
+      margin: 20px;
+      font-size: 36px;
+      color: darkblue;
+    }
+
+    p {
+      font-family: Arial, Helvetica, sans-serif;  
+      font-size: 16px;
+      text-align: justify;
+      margin: 20px;
+    }
+
+    
